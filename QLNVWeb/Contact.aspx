@@ -10,3 +10,4 @@
         <li>Email: lienhe@example.com</li>
     </ul>
 </asp:Content>
+<%-- Cap nhat trang lien he bang Visual Studio --%>
