@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Thư mục biên dịch
+bin/
+obj/
+
+# Gói NuGet (sẽ tải lại khi build)
+packages/
+
+# File log, file tạm
+*.log
+
+# Dữ liệu nhạy cảm
+ConnectionStrings.config

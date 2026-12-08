@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Sao chep file nay thanh ConnectionStrings.config roi sua cho dung may cua ban -->
+<connectionStrings>
+  <add name="QLNVConnection"
+       connectionString="Data Source=.\SQLEXPRESS;Initial Catalog=QLNV_GitDemo;Integrated Security=True;TrustServerCertificate=True"
+       providerName="System.Data.SqlClient" />
+</connectionStrings>

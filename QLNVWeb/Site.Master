@@ -1,0 +1,27 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="QLNVWeb.SiteMaster" %>
+<!DOCTYPE html>
+<html lang="vi">
+<head runat="server">
+    <meta charset="utf-8" />
+    <title>QLNV - Quản lý nhân viên</title>
+    <link href="~/Content/Site.css" rel="stylesheet" runat="server" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <header class="topbar">
+            <span class="brand">QLNV</span>
+            <nav>
+                <a href="Default.aspx">Trang chủ</a>
+                <a href="NhanVien.aspx">Nhân viên</a>
+            </nav>
+        </header>
+        <main class="container">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+            </asp:ContentPlaceHolder>
+        </main>
+        <footer class="footer">Dự án mẫu thực hành Git - Lập trình Web ASPX</footer>
+    </form>
+</body>
+</html>

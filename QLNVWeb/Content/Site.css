@@ -1,0 +1,14 @@
+body { font-family: Segoe UI, Arial, sans-serif; margin: 0; color: #222; background: #f6f7f9; }
+.topbar { background: #1f3864; color: #fff; padding: 12px 24px; display: flex; align-items: center; gap: 32px; }
+.topbar .brand { font-weight: bold; font-size: 20px; }
+.topbar nav a { color: #fff; text-decoration: none; margin-right: 16px; }
+.topbar nav a:hover { text-decoration: underline; }
+.container { max-width: 860px; margin: 24px auto; padding: 0 16px; }
+.footer { text-align: center; color: #777; padding: 24px; font-size: 13px; }
+.grid { border-collapse: collapse; width: 100%; background: #fff; margin-bottom: 24px; }
+.grid th, .grid td { border: 1px solid #ccc; padding: 6px 10px; text-align: left; }
+.grid th { background: #d9e2f3; }
+.form-row { margin-bottom: 10px; }
+.form-row label { display: inline-block; width: 100px; }
+.error { color: #b00020; display: block; margin-bottom: 12px; }
+.ok { color: #1b7f3b; display: block; margin-bottom: 12px; }
