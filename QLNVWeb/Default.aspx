@@ -4,7 +4,7 @@
 </asp:Content>
 
 <asp:Content ID="Content2" ContentPlaceHolderID="MainContent" runat="server">
-    <h1>Hệ thống quản lý nhân viên</h1>
+    <h1>Quản lý nhân viên - Nhóm 8</h1>
     <p>Đây là website ASP.NET Web Forms đơn giản dùng để thực hành Git, GitHub và GitLab.</p>
     <ul>
         <li>Trang chủ: giới thiệu dự án.</li>
